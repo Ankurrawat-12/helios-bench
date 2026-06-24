@@ -1,0 +1,22 @@
+{
+  "name": "@healosbench/eval",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "bun test",
+    "check-types": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@healosbench/shared": "workspace:*",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@healosbench/config": "workspace:*",
+    "@types/bun": "catalog:",
+    "typescript": "catalog:"
+  }
+}
